@@ -522,6 +522,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Database
 |  |
 | ------- |
+| [0178-rank-scores](https://github.com/Mukesh-Selvam/leetHub/tree/master/0178-rank-scores) |
 | [1741-find-total-time-spent-by-each-employee](https://github.com/Mukesh-Selvam/leetHub/tree/master/1741-find-total-time-spent-by-each-employee) |
 ## Longest Increasing Subsequence
 |  |
