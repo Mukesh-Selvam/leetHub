@@ -206,6 +206,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1266-minimum-time-visiting-all-points](https://github.com/Mukesh-Selvam/leetHub/tree/master/1266-minimum-time-visiting-all-points) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Mukesh-Selvam/leetHub/tree/master/1352-product-of-the-last-k-numbers) |
 | [1409-queries-on-a-permutation-with-key](https://github.com/Mukesh-Selvam/leetHub/tree/master/1409-queries-on-a-permutation-with-key) |
+| [1450-number-of-students-doing-homework-at-a-given-time](https://github.com/Mukesh-Selvam/leetHub/tree/master/1450-number-of-students-doing-homework-at-a-given-time) |
 | [1535-find-the-winner-of-an-array-game](https://github.com/Mukesh-Selvam/leetHub/tree/master/1535-find-the-winner-of-an-array-game) |
 | [1733-minimum-number-of-people-to-teach](https://github.com/Mukesh-Selvam/leetHub/tree/master/1733-minimum-number-of-people-to-teach) |
 | [2073-time-needed-to-buy-tickets](https://github.com/Mukesh-Selvam/leetHub/tree/master/2073-time-needed-to-buy-tickets) |
