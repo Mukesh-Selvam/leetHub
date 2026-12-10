@@ -140,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0516-longest-palindromic-subsequence](https://github.com/Mukesh-Selvam/leetHub/tree/master/0516-longest-palindromic-subsequence) |
 | [0518-coin-change-ii](https://github.com/Mukesh-Selvam/leetHub/tree/master/0518-coin-change-ii) |
 | [0526-beautiful-arrangement](https://github.com/Mukesh-Selvam/leetHub/tree/master/0526-beautiful-arrangement) |
+| [0542-01-matrix](https://github.com/Mukesh-Selvam/leetHub/tree/master/0542-01-matrix) |
 | [0553-optimal-division](https://github.com/Mukesh-Selvam/leetHub/tree/master/0553-optimal-division) |
 | [0647-palindromic-substrings](https://github.com/Mukesh-Selvam/leetHub/tree/master/0647-palindromic-substrings) |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/Mukesh-Selvam/leetHub/tree/master/0673-number-of-longest-increasing-subsequence) |
@@ -186,6 +187,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0525-contiguous-array](https://github.com/Mukesh-Selvam/leetHub/tree/master/0525-contiguous-array) |
 | [0526-beautiful-arrangement](https://github.com/Mukesh-Selvam/leetHub/tree/master/0526-beautiful-arrangement) |
 | [0539-minimum-time-difference](https://github.com/Mukesh-Selvam/leetHub/tree/master/0539-minimum-time-difference) |
+| [0542-01-matrix](https://github.com/Mukesh-Selvam/leetHub/tree/master/0542-01-matrix) |
 | [0553-optimal-division](https://github.com/Mukesh-Selvam/leetHub/tree/master/0553-optimal-division) |
 | [0598-range-addition-ii](https://github.com/Mukesh-Selvam/leetHub/tree/master/0598-range-addition-ii) |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/Mukesh-Selvam/leetHub/tree/master/0673-number-of-longest-increasing-subsequence) |
@@ -280,6 +282,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0301-remove-invalid-parentheses](https://github.com/Mukesh-Selvam/leetHub/tree/master/0301-remove-invalid-parentheses) |
 | [0322-coin-change](https://github.com/Mukesh-Selvam/leetHub/tree/master/0322-coin-change) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/Mukesh-Selvam/leetHub/tree/master/0530-minimum-absolute-difference-in-bst) |
+| [0542-01-matrix](https://github.com/Mukesh-Selvam/leetHub/tree/master/0542-01-matrix) |
 | [0559-maximum-depth-of-n-ary-tree](https://github.com/Mukesh-Selvam/leetHub/tree/master/0559-maximum-depth-of-n-ary-tree) |
 | [0617-merge-two-binary-trees](https://github.com/Mukesh-Selvam/leetHub/tree/master/0617-merge-two-binary-trees) |
 | [0623-add-one-row-to-tree](https://github.com/Mukesh-Selvam/leetHub/tree/master/0623-add-one-row-to-tree) |
@@ -292,6 +295,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0064-minimum-path-sum](https://github.com/Mukesh-Selvam/leetHub/tree/master/0064-minimum-path-sum) |
 | [0079-word-search](https://github.com/Mukesh-Selvam/leetHub/tree/master/0079-word-search) |
 | [0419-battleships-in-a-board](https://github.com/Mukesh-Selvam/leetHub/tree/master/0419-battleships-in-a-board) |
+| [0542-01-matrix](https://github.com/Mukesh-Selvam/leetHub/tree/master/0542-01-matrix) |
 | [0807-max-increase-to-keep-city-skyline](https://github.com/Mukesh-Selvam/leetHub/tree/master/0807-max-increase-to-keep-city-skyline) |
 | [1219-path-with-maximum-gold](https://github.com/Mukesh-Selvam/leetHub/tree/master/1219-path-with-maximum-gold) |
 | [3446-sort-matrix-by-diagonals](https://github.com/Mukesh-Selvam/leetHub/tree/master/3446-sort-matrix-by-diagonals) |
