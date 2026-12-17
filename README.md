@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0031-next-permutation](https://github.com/Mukesh-Selvam/leetHub/tree/master/0031-next-permutation) |
 | [0647-palindromic-substrings](https://github.com/Mukesh-Selvam/leetHub/tree/master/0647-palindromic-substrings) |
 | [0696-count-binary-substrings](https://github.com/Mukesh-Selvam/leetHub/tree/master/0696-count-binary-substrings) |
 | [1089-duplicate-zeros](https://github.com/Mukesh-Selvam/leetHub/tree/master/1089-duplicate-zeros) |
@@ -166,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Mukesh-Selvam/leetHub/tree/master/0001-two-sum) |
+| [0031-next-permutation](https://github.com/Mukesh-Selvam/leetHub/tree/master/0031-next-permutation) |
 | [0039-combination-sum](https://github.com/Mukesh-Selvam/leetHub/tree/master/0039-combination-sum) |
 | [0063-unique-paths-ii](https://github.com/Mukesh-Selvam/leetHub/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/Mukesh-Selvam/leetHub/tree/master/0064-minimum-path-sum) |
