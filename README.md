@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/Mukesh-Selvam/leetHub/tree/master/0022-generate-parentheses) |
 | [0072-edit-distance](https://github.com/Mukesh-Selvam/leetHub/tree/master/0072-edit-distance) |
 | [0079-word-search](https://github.com/Mukesh-Selvam/leetHub/tree/master/0079-word-search) |
+| [0139-word-break](https://github.com/Mukesh-Selvam/leetHub/tree/master/0139-word-break) |
 | [0257-binary-tree-paths](https://github.com/Mukesh-Selvam/leetHub/tree/master/0257-binary-tree-paths) |
 | [0282-expression-add-operators](https://github.com/Mukesh-Selvam/leetHub/tree/master/0282-expression-add-operators) |
 | [0301-remove-invalid-parentheses](https://github.com/Mukesh-Selvam/leetHub/tree/master/0301-remove-invalid-parentheses) |
@@ -130,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/Mukesh-Selvam/leetHub/tree/master/0070-climbing-stairs) |
 | [0072-edit-distance](https://github.com/Mukesh-Selvam/leetHub/tree/master/0072-edit-distance) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Mukesh-Selvam/leetHub/tree/master/0124-binary-tree-maximum-path-sum) |
+| [0139-word-break](https://github.com/Mukesh-Selvam/leetHub/tree/master/0139-word-break) |
 | [0198-house-robber](https://github.com/Mukesh-Selvam/leetHub/tree/master/0198-house-robber) |
 | [0322-coin-change](https://github.com/Mukesh-Selvam/leetHub/tree/master/0322-coin-change) |
 | [0337-house-robber-iii](https://github.com/Mukesh-Selvam/leetHub/tree/master/0337-house-robber-iii) |
@@ -162,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/Mukesh-Selvam/leetHub/tree/master/0070-climbing-stairs) |
+| [0139-word-break](https://github.com/Mukesh-Selvam/leetHub/tree/master/0139-word-break) |
 | [0509-fibonacci-number](https://github.com/Mukesh-Selvam/leetHub/tree/master/0509-fibonacci-number) |
 ## Array
 |  |
@@ -175,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0079-word-search](https://github.com/Mukesh-Selvam/leetHub/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/Mukesh-Selvam/leetHub/tree/master/0090-subsets-ii) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Mukesh-Selvam/leetHub/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0139-word-break](https://github.com/Mukesh-Selvam/leetHub/tree/master/0139-word-break) |
 | [0198-house-robber](https://github.com/Mukesh-Selvam/leetHub/tree/master/0198-house-robber) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Mukesh-Selvam/leetHub/tree/master/0215-kth-largest-element-in-an-array) |
 | [0307-range-sum-query-mutable](https://github.com/Mukesh-Selvam/leetHub/tree/master/0307-range-sum-query-mutable) |
@@ -248,6 +252,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Mukesh-Selvam/leetHub/tree/master/0001-two-sum) |
+| [0139-word-break](https://github.com/Mukesh-Selvam/leetHub/tree/master/0139-word-break) |
 | [0409-longest-palindrome](https://github.com/Mukesh-Selvam/leetHub/tree/master/0409-longest-palindrome) |
 | [0491-non-decreasing-subsequences](https://github.com/Mukesh-Selvam/leetHub/tree/master/0491-non-decreasing-subsequences) |
 | [0525-contiguous-array](https://github.com/Mukesh-Selvam/leetHub/tree/master/0525-contiguous-array) |
@@ -565,4 +570,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/Mukesh-Selvam/leetHub/tree/master/0207-course-schedule) |
+## Trie
+|  |
+| ------- |
+| [0139-word-break](https://github.com/Mukesh-Selvam/leetHub/tree/master/0139-word-break) |
+## Brute-Force Search
+|  |
+| ------- |
+| [0139-word-break](https://github.com/Mukesh-Selvam/leetHub/tree/master/0139-word-break) |
 <!---LeetCode Topics End-->
